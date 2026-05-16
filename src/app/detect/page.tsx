@@ -215,9 +215,9 @@ export default function DetectPage() {
                             className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
                         />
                         <div className="flex flex-col items-center justify-center space-y-2">
-                            <div className="p-3 bg-green-100 rounded-full group-hover:scale-110 transition-transform">
+                            
                                 <Upload className="h-6 w-6 text-green-600" />
-                            </div>
+                            
                             <span className="text-gray-600 font-medium">Click to Upload</span>
                             <span className="text-xs text-gray-400">JPG, PNG (Max 10MB)</span>
                         </div>
