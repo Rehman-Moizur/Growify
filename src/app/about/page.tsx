@@ -286,7 +286,7 @@ export default function AboutPage() {
               </div>
               <h2 className="text-2xl md:text-3xl font-bold mb-3">Supervised By</h2>
               <p className="text-3xl font-extrabold text-green-200 mb-2">Mr. Abid Hussain</p>
-              <p className="text-green-100/80 text-lg font-medium">Assistant Professor</p>
+              <p className="text-green-100/80 text-lg font-medium">Associate Professor</p>
               <p className="text-green-100/80 text-base mt-1">Department of Applied Physics — University of Karachi</p>
             </div>
           </div>
